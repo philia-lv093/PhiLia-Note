@@ -2,16 +2,20 @@
 
 [下载 Windows 版](https://github.com/philia-lv093/PhiLia-Note/releases/latest)
 
-## PhiLia Note 0.3 · Windows x64
+## PhiLia Note 0.4 · Windows x64
 
 把 PDF、Word、PPT、Markdown 和 TXT 拖进资料库，输入问题后点击引用，就能回到对应页、幻灯片或段落。
 
-### 这版新增
+### 这次用的哪个模型？还剩多少额度？
 
-- Windows 独立窗口，退出前二次确认，默认继续使用。新图标保留了羽毛笔和书。
-- 支持编辑文本笔记、自动保存草稿、回收站恢复、分组搜索和收藏。
-- 问答先显示本机找到的原文，再由你选择是否生成回答。支持 ChatGPT 订阅（Codex CLI）和 Gemini（Antigravity CLI），也可选择 DeepSeek、OpenAI、Gemini API、Ollama 或自定义兼容接口。
-- 订阅方式使用各自客户端的已登录账号和额度。订阅调用失败会提示错误，不会切换到 API。
+- 左侧新增「模型与账户」，空资料库也能查看。客户端支持时，会显示脱敏账号、套餐、可用模型、剩余额度和重置时间。
+- 在「知识库问答」的提问框下方就能切换服务和模型。常用选择会保存在本机，自定义接口和手填密钥只在当前窗口使用。
+- 回答顶部显示服务、模型和耗时。客户端没有返回模型名时，会标明所选模型和信息缺失情况。
+- 点击「复制回答」可一起复制出处，方便整理复习笔记。
+
+支持通过 Codex CLI 使用 ChatGPT 订阅，通过 Antigravity CLI 使用 Gemini，也可以选择 DeepSeek、OpenAI、Gemini API、Ollama 或自定义兼容接口。订阅调用失败时不会自动切换到 API。
+
+因为某些不可抗力因素，本软件不支持克劳德大小姐（
 
 ### 安装与升级
 
