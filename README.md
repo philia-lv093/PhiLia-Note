@@ -2,14 +2,21 @@
 
 [下载 Windows 版](https://github.com/philia-lv093/PhiLia-Note/releases/latest)
 
-## PhiLia Note 0.9 · Windows x64
+## PhiLia Note 0.10 · Windows x64
 
 把 PDF、Word、PPT、Markdown 和 TXT 拖进资料库，输入问题后点击引用，就能回到对应页、幻灯片或段落。
+
+### 这次更新
+
+- 扫描书不用逐页操作了。打开 PDF 点「批量识别」，用 Windows 本地 OCR 补齐缺文字的页。分批保存，随时可以停止，下次跳过已有文字的页。空白页、复杂排版和公式仍需对照原版。
+- 支持分级分组，例如「物理/分析力学」。选父组可浏览、搜索和提问整个分支，支持整组移动。已有名称中的 / 会作为层级分隔符。
+- 本地语义索引随资料库存储和迁移。再次搜索只需为未索引或已变化的内容计算向量。存储页显示索引段数。
+- PDF 记住阅读页码，支持方向键翻页，搜索结果优先跳到引用页。
 
 ### 中英互搜
 
 - 「跨语言」默认使用内置离线词典。输入「交集」或 intersection，点击译词即可单独筛选，点击结果直接定位到原文。可用「交集 | intersection」手动指定多个词。
-- 「本地语义」按句意查找。首次使用会询问是否从 Hugging Face 下载约 135 MB 的模型到当前资料库旁的 PhiLia-MiniLM-v1 文件夹。下载校验后可离线使用，不需要 API 或订阅。只在内存缓存向量，重启后首次搜索较慢，大型资料库建议先选择分组。更换资料库位置后可复制该模型文件夹或重新下载。
+- 「本地语义」按句意查找。首次使用会询问是否从 Hugging Face 下载约 135 MB 的模型到当前资料库旁的 PhiLia-MiniLM-v1 文件夹。下载校验后可离线使用，不需要 API 或订阅。语义索引保存在资料库内，首次需要计算，重启可复用。更换资料库位置后可复制该模型文件夹或重新下载。
 - 词典可能列出多个词义，语义匹配显示最多 50 条相似片段，请对照原文判断。扫描页请先识别文字。
 - 「AI 翻译」需手动选择，翻译时只将搜索词和目标语言交给所选服务，资料在本机检索。
 - 词典根据 [ECDICT](https://github.com/skywind3000/ECDICT) 提取并补充部分术语。语义模型为 [MiniLM](https://huggingface.co/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2) 的 [Xenova ONNX 量化版](https://huggingface.co/Xenova/paraphrase-multilingual-MiniLM-L12-v2)。
