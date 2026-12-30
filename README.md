@@ -2,9 +2,15 @@
 
 [下载 Windows 版](https://github.com/philia-lv093/PhiLia-Note/releases/latest)
 
-## PhiLia Note 0.5 · Windows x64
+## PhiLia Note 0.6 · Windows x64
 
 把 PDF、Word、PPT、Markdown 和 TXT 拖进资料库，输入问题后点击引用，就能回到对应页、幻灯片或段落。
+
+### 资料库可以搬家了
+
+- 在「存储与迁移」选择本机目录，一键复制并校验资料库，自动切换后在原位置保留备份。目标目录若已有同名资料库，请另选目录。
+- 单文件导入上限从 50 MB 提高到 500 MB。原件分块传输和入库，解析及全文索引仍需额外内存与磁盘空间。
+- 迁移后请使用 0.6 或更高版本，旧版只识别默认目录。
 
 ### 推理等级和自动更新
 
