@@ -2,15 +2,17 @@
 
 [下载 Windows 版](https://github.com/philia-lv093/PhiLia-Note/releases/latest)
 
-## PhiLia Note 0.8 · Windows x64
+## PhiLia Note 0.9 · Windows x64
 
 把 PDF、Word、PPT、Markdown 和 TXT 拖进资料库，输入问题后点击引用，就能回到对应页、幻灯片或段落。
 
-### 跨语言搜索
+### 中英互搜
 
-在「跨语言」输入 intersection，目标语言可填中文、英语、日语等。点击「翻译并搜索」后，所选服务只接收搜索词与目标语言，应用在本机搜索原词和候选译词。译词可能有多种含义，可点击单个译词筛选。
-
-直接输入「交集 | intersection | 共通部分」可离线查找。每个匹配位置单独列出，点击跳到对应页或段落，PDF 可切换至原版核对。
+- 「跨语言」默认使用内置离线词典。输入「交集」或 intersection，点击译词即可单独筛选，点击结果直接定位到原文。可用「交集 | intersection」手动指定多个词。
+- 「本地语义」按句意查找。首次使用会询问是否从 Hugging Face 下载约 135 MB 的模型到当前资料库旁的 PhiLia-MiniLM-v1 文件夹。下载校验后可离线使用，不需要 API 或订阅。只在内存缓存向量，重启后首次搜索较慢，大型资料库建议先选择分组。更换资料库位置后可复制该模型文件夹或重新下载。
+- 词典可能列出多个词义，语义匹配显示最多 50 条相似片段，请对照原文判断。扫描页请先识别文字。
+- 「AI 翻译」需手动选择，翻译时只将搜索词和目标语言交给所选服务，资料在本机检索。
+- 词典根据 [ECDICT](https://github.com/skywind3000/ECDICT) 提取并补充部分术语。语义模型为 [MiniLM](https://huggingface.co/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2) 的 [Xenova ONNX 量化版](https://huggingface.co/Xenova/paraphrase-multilingual-MiniLM-L12-v2)。
 
 ### PDF 阅读与检索
 
