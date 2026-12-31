@@ -2,11 +2,16 @@
 
 [下载 Windows 版](https://github.com/philia-lv093/PhiLia-Note/releases/latest)
 
-## PhiLia Note 0.16 · Windows x64
+## PhiLia Note 0.17 · Windows x64
 
 把 PDF、Word、PPT、Markdown 和 TXT 拖进资料库，输入问题后点击引用，就能回到对应页、幻灯片或段落。
 
-### 这次更新 · 保存 API 与选模型
+### 这次更新 · 模型版本一目了然
+- DeepSeek 选择器和问答结果显示官方完整版本，保留原始模型 ID。支持按名称、版本号和 ID 搜索、复制名称。
+- 打开 DeepSeek 设置时从[官方版本表](https://api-docs.deepseek.com/quick_start/pricing/)核对版本，缓存 6 小时。手动获取列表会重新核对，离线时标注缓存或内置来源。版本查询不携带 API Key 和资料。
+- 模型列表中的名称和版本会用于显示。回答优先标明本次接口返回的版本。自定义接口不会套用官方对应关系。
+
+### 保存 API 与选模型
 - 订阅和常用服务直接显示，OpenAI 与 Gemini 的 API 入口收在「更多接口」。不会自动下载模型。
 - API 支持按服务和模型记住推理等级，默认跟随模型。各接口可用档位有差异，较高等级可能增加费用与耗时。
 - 在「模型与账户」填好密钥，点击「保存并获取模型」。可按名称筛选、点选模型，重新启动后沿用上次选择。
